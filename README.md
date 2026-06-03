@@ -169,6 +169,12 @@ streamlit run app.py
 * City-level restaurant insights and geographical visualization.
 
 ---
+Deployment
+
+The project is deployed using Streamlit Community Cloud.
+
+Live Application:
+https://restaurantintelligencesystem-riauncspfhhjstmhk7rflv.streamlit.app/
 
 ## Future Improvements
 
@@ -182,7 +188,7 @@ streamlit run app.py
 
 ## Author
 
-**Jishnu S**
+**J S Jishnu **
 
 B.Tech CSE (AI & Data Engineering)
 
